@@ -1,0 +1,732 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f8f6eb;
+    color: #1a1a1a;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #55261c;
+    color: #ffffff;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 18px 20px 8px;
+    margin: 0;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.search-bar {
+    width: 400px;
+    max-width: 100%;
+    padding: 10px 16px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    box-sizing: border-box;
+}
+
+nav {
+    background-color: #55261c;
+    padding: 8px 40px 16px;
+    text-align: center;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 14px;
+    font-size: 1.05rem;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f4c95d;
+}
+
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+main h1,
+main h2, 
+main h3 {
+    color: #3c1c16;
+}
+
+main p {
+    margin-bottom: 20px;
+}
+
+main img {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    border-radius: 6px;
+}
+
+.layout {
+    display: flex;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    align-items: flex-start;
+}
+
+.layout main {
+    flex: 3;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+
+.sidebar {
+    flex: 1;
+    border: 1px dashed #ccc;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.sidebar label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+footer {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+    color: #555555;
+}
+
+footer hr {
+    border: none;
+    border-top: 1px solid #dddddd;
+    margin-bottom: 20px;
+}
+
+.banner {
+    background-color: #f1e7d0;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #8c2d19;
+    color: #ffffff;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.btn-secondary {
+    background-color: #555555;
+}
+
+.detail-img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+table.metadata {
+    width: 100%;
+    max-width: 500px;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+table.metadata td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+table.metadata td:first-child {
+    font-weight: bold;
+    width: 180px;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.related-item {
+    display: block;
+    text-decoration: none;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+}
+
+.related-item img {
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 5px;
+}
+
+.form-intro {
+    margin-bottom: 25px;
+}
+
+.form-intro h1 { 
+    margin: 0 0 8px;
+    font-size: 2rem;
+    color: #55261c;
+}
+
+.form-intro p {
+    margin: 0;
+    color: #55261c;
+}
+
+.status-galat {
+    background-color: #fdecea;
+    color: #c0392b;
+}
+
+.form-login {
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.registration-form {
+    background-color: #ffffff;
+    padding: 28px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    color: #1a1a1a;
+}
+
+.registration-form .form-section-heading {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.registration-form .form-section-heading .require-note {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+.registration-form .form-section-heading h2 {
+    margin: 0 0 6px;
+    font-size: 1.4rem;
+    color: #55261c;
+}
+
+.registration-form .form-section-heading p {
+    margin: 0 0 4px;
+    color: #555555;
+    font-size: 0.9rem;
+}
+
+.registration-form .require-note {
+    font-size: 0.8rem;
+}
+
+.registration-form small,
+.registration-form .field-description,
+.registration-form .form-disclaimer {
+    font-size: 0.8rem;
+    color: #555555;
+}
+.registration-form small {
+    display: block;
+    margin-top: 5px;
+}
+.registration-form .field-description {
+    margin: 0 0 10px;
+}
+.registration-form .wajib {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+.registration-form .opsional {
+    font-weight: normal;
+    font-size: 0.85rem;
+    color: #555555;
+}
+
+.registration-form .form-group {
+    margin: 0 0 22px;
+    padding: 0;
+    border: none;
+}
+.registration-form label,
+.registration-form legend {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #1a1a1a;
+}
+
+.registration-form input[type="text"],
+.registration-form input[type="email"],
+.registration-form input[type="date"],
+.registration-form input[type="tel"],
+.registration-form select {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    background-color: #ffffff;
+    font-family: inherit;
+    font-size: 1rem;
+    color: #1a1a1a;
+    box-sizing: border-box;
+}
+.registration-form input::placeholder {
+    color: #999999;
+}
+
+.registration-form input:focus:invalid,
+.registration-form select:focus:invalid {
+    outline: none;
+    border-color: #d32f2f;
+    box-shadow: 0 0 0 3px rgba(211, 47, 47, 0.2);
+}
+.registration-form input:focus:valid,
+.registration-form select:focus:valid {
+    outline: none;
+    border-color: #2e7d32;
+    box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.2);
+}
+
+.registration-form input:is([type="text"], [type="email"], [type="tel"]):not(:placeholder-shown):valid,
+.registration-form input[type="date"]:valid,
+.registration-form select:valid {
+    background-color: #f8f6eb;
+    border-color: #2e7d32;
+}
+
+.registration-form fieldset.form-group {
+    padding: 14px 16px 16px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+.registration-form legend {
+    padding: 0 8px;
+    color: #55261c;
+}
+.registration-form .choice-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+}
+.registration-form .choice-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: #ffffff;
+    font-weight: normal;
+    cursor: pointer;
+}
+.registration-form .choice-item:hover {
+    background-color: #f8f6eb;
+    border-color: #55261c;
+}
+.registration-form .choice-item:has(input:checked) {
+    background-color: #f8f6eb;
+    border-color: #55261c;
+}
+.registration-form .choice-item input {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: #55261c;
+    flex-shrink: 0;
+}
+.registration-form .choice-item input:focus-visible {
+    outline: 2px solid #f4c95d;
+    outline-offset: 2px;
+}
+
+.registration-form .form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+.registration-form .btn-daftar,
+.registration-form .btn-reset {
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+.registration-form .btn-daftar {
+    flex: 1;
+    background-color: #55261c;
+    border: 1px solid #55261c;
+    color: #ffffff;
+}
+.registration-form .btn-daftar:hover {
+    background-color: #3c1c16;
+}
+.registration-form .btn-reset {
+    background-color: transparent;
+    border: 1px solid #ddd;
+    color: #555555;
+}
+.registration-form .btn-reset:hover {
+    background-color: #f8f6eb;
+}
+.registration-form .form-disclaimer {
+    margin: 16px 0 0;
+    text-align: center;
+}
+
+.registration-form input[type="password"],
+.registration-form input[type="tel"] {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    background-color: #ffffff;
+    font-family: inherit;
+    font-size: 1rem;
+    color: #1a1a1a;
+    box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+    .registration-form { padding: 18px; }
+    .registration-form .form-actions { flex-direction: column; }
+}
+
+.hasil-tiket {
+    max-width: 500px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 20px;
+    margin: 0 auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.judul-tengah {
+    text-align: center;
+}
+
+.status {
+    padding: 12px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.status-diskon {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
+
+.status-normal {
+    background-color: #fff4e0;
+    color: #b26a00;
+}
+
+/* kolom tambahan di form */
+.registration-form input[type="number"],
+.registration-form input[type="password"],
+.registration-form input[type="tel"],
+.registration-form textarea {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    background-color: #ffffff;
+    font-family: inherit;
+    font-size: 1rem;
+    color: #1a1a1a;
+    box-sizing: border-box;
+}
+.registration-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* pesan status */
+.status-normal,
+.status-diskon {
+    background-color: #f1e7d0;
+    color: #55261c;
+}
+.status-galat {
+    background-color: #fdecea;
+    color: #c0392b;
+}
+.form-login {
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+/* tombol di kartu katalog */
+.card-aksi {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card-aksi form {
+    margin: 0;
+}
+.btn-hapus {
+    background-color: #c0392b;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 1rem;
+}
+.form-actions .btn {
+    margin-top: 0;
+}
+
+.registration-form input[type="file"] {
+    display: block;
+    width: 100%;
+    padding: 10px 12px;
+    border: 2px dashed #ddd;
+    border-radius: 6px;
+    background-color: #ffffff;
+    font-family: inherit;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+.registration-form .preview-gambar {
+    width: 200px;
+    margin: 0 0 10px;
+}
+
+/* foto di kartu katalog seragam, apa pun ukuran aslinya */
+.card img {
+    height: 180px;
+    object-fit: cover;
+}
+
+.form-tiket {
+    max-width: 500px;
+    margin-bottom: 25px;
+}
+
+.form-tiket label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+}
+
+.form-tiket input[type="text"],
+.form-tiket input[type="number"],
+.form-tiket select {
+    width: 100%;
+    padding: 8px 12px;
+    border: 2px solid #cccccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.form-tiket input:focus:invalid {
+    border-color: #d32f2f;
+    outline: none;
+}
+
+.form-tiket input:focus:valid,
+.form-tiket select:focus {
+    border-color: #2e7d32;
+    outline: none;
+}
+
+.form-tiket button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+/* ===== Percantik tampilan ===== */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f8f6eb;
+}
+
+h1, h3, .logo {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Header dengan gradasi dan bayangan */
+header {
+    background: linear-gradient(135deg, #55261c, #8c2d19);
+    padding: 22px 40px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.logo {
+    font-size: 28px;
+    letter-spacing: 0.5px;
+}
+
+/* Menu dengan garis motif tenun di bawahnya */
+nav {
+    background-color: #3c1c16;
+    padding: 0;
+    border-bottom: 6px solid transparent;
+    border-image: repeating-linear-gradient(
+        90deg, #c9a227 0 12px, #8c2d19 12px 24px, #f8f6eb 24px 28px
+    ) 1;
+}
+
+nav a {
+    display: inline-block;
+    padding: 14px 18px;
+    margin: 0;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s;
+}
+
+nav a:hover {
+    color: #f4c95d;
+    border-bottom-color: #f4c95d;
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+/* Judul bagian dengan aksen emas */
+main h3 {
+    font-size: 1.6rem;
+    border-left: 5px solid #c9a227;
+    padding-left: 12px;
+}
+
+/* Kartu koleksi lebih hidup */
+.card,
+.collection-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover,
+.collection-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+
+.card img,
+.collection-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Tombol */
+.btn {
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn:hover {
+    background-color: #55261c;
+    transform: translateY(-2px);
+}
+
+/* Banner utama di beranda */
+.hero {
+    background:
+        linear-gradient(rgba(60, 28, 22, 0.65), rgba(60, 28, 22, 0.65)),
+        url('gambar/museum_tekstil6.jpg') center / cover;
+    color: #ffffff;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 2.6rem;
+    margin: 0 0 12px;
+    color: #ffffff;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 24px;
+    font-size: 1.1rem;
+}
+
+.hero .btn {
+    background-color: #c9a227;
+    color: #3c1c16;
+}
+
+.hero .btn:hover {
+    background-color: #f4c95d;
+}
+
+/* Footer gelap */
+footer {
+    max-width: none;
+    margin: 60px 0 0;
+    padding: 30px 20px;
+    background-color: #3c1c16;
+    color: #f8f6eb;
+}
+
+footer hr {
+    display: none;
+}

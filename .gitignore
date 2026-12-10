@@ -1,0 +1,8 @@
+# File sistem & editor
+Thumbs.db
+.DS_Store
+desktop.ini
+.vscode/
+.idea/
+*.log
+*.tmp
